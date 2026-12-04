@@ -1,0 +1,105 @@
+/COM,ANSYS RELEASE 2024 R1           BUILD 24.1      UP20231106       01:33:40
+
+ *** WARNING ***                         CP =       0.547   TIME= 01:33:40
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** WARNING ***                         CP =       0.547   TIME= 01:33:40
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =       1.984   TIME= 01:33:42
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =       3.203   TIME= 01:33:43
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =       4.312   TIME= 01:33:44
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =       5.422   TIME= 01:33:45
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =       6.531   TIME= 01:33:45
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =       7.672   TIME= 01:33:46
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =       8.859   TIME= 01:33:47
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      10.000   TIME= 01:33:48
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      11.172   TIME= 01:33:49
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      12.328   TIME= 01:33:50
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      13.453   TIME= 01:33:51
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      14.516   TIME= 01:33:52
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      15.641   TIME= 01:33:53
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      16.828   TIME= 01:33:54
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      17.969   TIME= 01:33:55
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      19.062   TIME= 01:33:56
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      20.172   TIME= 01:33:57
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      21.281   TIME= 01:33:58
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
+
+ *** WARNING ***                         CP =      22.375   TIME= 01:33:59
+ Material number 2 (used by element 1414) should normally have at least  
+ one MP or one TB type command associated with it.  Output of energy by  
+ material may not be available.                                          
